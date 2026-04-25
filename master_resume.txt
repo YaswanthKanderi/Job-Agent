@@ -1,0 +1,40 @@
+JANE DOE
+Melbourne, VIC | jane.doe@example.com | +61 400 000 000 | linkedin.com/in/janedoe | github.com/janedoe
+
+SUMMARY
+Backend-leaning software engineer with 5 years of experience building Python services, data pipelines, and APIs. Strong in distributed systems, AWS, and TypeScript on the side. Most energised by problems where correctness matters and the system has to keep working at 3am.
+
+SKILLS
+- Languages: Python, TypeScript, Go, SQL
+- Backend: FastAPI, Django, gRPC, Kafka, Celery
+- Data: PostgreSQL, Redis, ClickHouse, dbt, Airflow
+- Infrastructure: AWS (ECS, Lambda, RDS, S3), Docker, Terraform, GitHub Actions
+- Practices: TDD, code review, on-call, incident response, technical writing
+
+EXPERIENCE
+
+Senior Software Engineer — Acme Analytics, Melbourne
+2023 - Present
+- Led the rebuild of the ingestion pipeline from a fragile cron-based system to a Kafka + Airflow architecture, reducing missed events from ~2%/week to <0.05%.
+- Designed and shipped the multi-tenant billing service in Python/FastAPI on AWS ECS, handling 40k+ invoices/month with no incidents in 18 months.
+- Mentored two junior engineers; introduced a pull-request review template that cut review cycles roughly in half.
+- Owned on-call rotation for 6 services; wrote runbooks that reduced average MTTR from 45 min to 12 min.
+
+Software Engineer — Bluefin Tech, Melbourne
+2020 - 2023
+- Built the customer-facing dashboard backend (Django + DRF) used by 12k+ daily active users.
+- Migrated the monolith's auth layer to OAuth2 / OIDC, including a phased cutover with zero customer downtime.
+- Implemented async background jobs with Celery + Redis, processing ~3M tasks per day at peak.
+- Wrote internal tooling in Go for log aggregation and replay, used by the on-call team.
+
+Junior Developer — Pixel Studio, Melbourne
+2019 - 2020
+- Maintained Django web apps for small-business clients.
+- Set up CI/CD with GitHub Actions across the team's 14 active repos.
+
+PROJECTS
+- Open-source contributor to httpx (Python HTTP client) — merged PRs around connection-pool behaviour.
+- Side project: a self-hosted RSS reader (Go + SQLite + HTMX) — ~600 GitHub stars.
+
+EDUCATION
+B.Sc. Computer Science — University of Melbourne, 2019

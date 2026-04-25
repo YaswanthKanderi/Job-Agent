@@ -1,0 +1,34 @@
+{
+  "_README": [
+    "Put REAL activities you did during employment gaps. The agent reframes them",
+    "into professional resume bullets so the gap reads as a productive period.",
+    "It will NEVER invent employment — and you shouldn't either, because",
+    "background checks and reference calls catch fabrications and cost you the",
+    "offer or the job.",
+    "",
+    "Examples of legitimate gap activities to list:",
+    "  - certifications and courses (with provider names)",
+    "  - open-source contributions or personal projects with real artefacts",
+    "  - freelance / consulting work (treat seriously — even one client counts)",
+    "  - caregiving, parenting, sabbatical, recovery — these are normal and",
+    "    can be labeled 'Career break' or grouped under a real activity",
+    "  - travel, language study, volunteering",
+    "",
+    "Run `python main.py analyze-gaps` to auto-detect gaps in your master resume.",
+    "The detector writes a starter template you can fill in."
+  ],
+
+  "gaps": [
+    {
+      "from": "Jun 2022",
+      "to": "Apr 2023",
+      "label": "Career break",
+      "activities": [
+        "Completed AWS Solutions Architect Associate certification (Mar 2023)",
+        "Built and shipped an open-source self-hosted RSS reader in Go and SQLite — ~600 GitHub stars, used in production by ~50 self-hosters",
+        "Took on freelance backend work for two clients building Django REST APIs",
+        "Studied distributed systems via the MIT 6.824 course materials"
+      ]
+    }
+  ]
+}

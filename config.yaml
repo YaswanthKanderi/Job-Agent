@@ -1,0 +1,73 @@
+# ===========================================
+# Job Agent Configuration
+# Edit this file to customise your job search
+# ===========================================
+
+# Claude model to use. Options:
+#   claude-opus-4-7    -> highest quality, most expensive
+#   claude-opus-4-6    -> high quality
+#   claude-sonnet-4-6  -> good quality, faster, cheaper (recommended)
+#   claude-haiku-4-5-20251001 -> fastest, cheapest
+claude_model: claude-sonnet-4-6
+
+# Job search criteria
+search:
+  # Keywords to look for in the job title or description (any match qualifies)
+  keywords:
+    - python developer
+    - backend engineer
+    - software engineer
+
+  # Skip a job if any of these words appear in title/description
+  exclude_keywords:
+    - senior staff
+    - principal
+    - manager
+
+  # Only keep jobs whose location contains one of these strings (leave empty for any)
+  # Use "remote" for remote-only filtering
+  locations:
+    - remote
+    - australia
+
+  # How many days back to look for newly posted jobs
+  max_age_days: 2
+
+  # Maximum number of jobs to process per run (cost control)
+  max_jobs_per_run: 10
+
+# Job sources to query
+sources:
+  remoteok:
+    enabled: true
+  # Adzuna requires API keys in .env
+  adzuna:
+    enabled: false
+    country: au   # gb, us, au, de, etc.
+    results_per_page: 20
+
+# ATS (Applicant Tracking System) optimisation
+ats:
+  # Extract keywords from each job description and weave them into the resume
+  # where the candidate has matching experience. Improves keyword scoring.
+  keyword_extraction: true
+
+# Employment-gap reframing
+gaps:
+  # Read data/gap_activities.json (or whatever you set below) and weave the
+  # candidate's REAL gap-period activities into tailored resumes.
+  enabled: true
+  activities_file: data/gap_activities.json
+
+# Cover letter behaviour
+cover_letter:
+  # When to generate a cover letter
+  # always | when_required | never
+  mode: when_required
+
+# Output options
+output:
+  # Where to save tailored resumes & cover letters
+  directory: outputs
+  # Excel tracker filename
+  excel_filename: applications.xlsx
